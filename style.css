@@ -1,0 +1,179 @@
+* {
+  margin: 0;
+}
+.p1 {
+  color: red;
+}
+
+.btn1 {
+  color: white;
+  background-color: darkblue;
+  border: none;
+  border-radius: 10px;
+  width: 120px;
+  height: 40px;
+}
+
+.p5 {
+  font-weight: 700;
+  font-size: 30px;
+}
+.div1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.div2 {
+  display: flex;
+  gap: 30px;
+}
+.bacroundimage1 {
+  background-image: url(./images/screen.png);
+  width: 100%;
+  height: 700px;
+  margin-top: 70px;
+  background-repeat: no-repeat;
+  background-image: cover;
+}
+.p6 {
+  color: white;
+  font-weight: 700;
+  font-size: 30px;
+}
+.p7 {
+  color: white;
+  font-weight: 400;
+  font-size: 16px;
+}
+.div3 {
+  padding-top: 150px;
+  padding-left: 30px;
+}
+.div4 {
+  display: flex;
+  gap: 30px;
+  padding-left: 50px;
+  padding-top: 30px;
+}
+.btn2 {
+  background-color: red;
+  border: none;
+  width: 6%;
+  color: white;
+  height: 30px;
+}
+.p8 {
+  font-weight: 700;
+  font-size: 30px;
+  margin-top: 50px;
+  margin-left: 30px;
+}
+.p9 {
+  color: grey;
+  font-weight: 400;
+  font-size: 20px;
+  margin-top: 5px;
+  margin-left: 30px;
+}
+.div5 {
+  width: 280px;
+  height: 280px;
+  border: 1px solid lightgray;
+  padding-top: 35px;
+  padding-left: 35px;
+  margin-top: 40px;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  border: 3px solid black;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  margin-bottom: 35px;
+}
+
+.p10 {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.p11 {
+  color: gray;
+  font-size: 18px;
+  margin-top: 10px;
+}
+.obshi1 {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+.obshi2 {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+.darsikind{
+  width: 260px;
+  border: 1px solid lightgray;
+  background: white;
+  margin: 30px;
+}
+
+.img1 {
+  width: 259px;
+  height: 189px;
+}
+
+.div6 {
+  padding: 15px;
+}
+
+.p10 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.p11 {
+  color: gray;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.p12 {
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.btn3 {
+  width: 100%;
+  height: 45px;
+  background-color: red;
+  color: white;
+  border: none;
+  font-size: 15px;
+  font-weight: 700;
+}
+.OBSHI2{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+.bacround-color{
+  background-color: darkblue;
+  width: 100%;
+  height: 250px;
+}
+.df{
+  display: flex;
+  color: white;
+  font-size: 25px;
+  font-weight: 700;
+  gap: 50px;
+  justify-content: center;
+}
